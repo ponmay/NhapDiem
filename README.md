@@ -20,6 +20,7 @@ Tải phiên bản mới nhất tại trang [**Releases**](https://github.com/po
 
 ## 2. Tính năng nổi bật
 
+- **Nhận ảnh trực tiếp từ điện thoại qua mã QR (Wi-Fi nội bộ):** Bấm **`📱 Quét QR ĐT`** ngay ở Bước 1 → mở Camera iPhone/Android quét mã QR → chọn 1 phát 30–100 ảnh `.heic`/`.jpg` hoặc chụp trực tiếp từng bài để bắn thẳng vào ứng dụng mà không cần cáp, không cần cài app ngoài và không bị nén mờ chữ.
 - **Nạp dữ liệu linh hoạt:** Kéo thả hoặc bấm `Browse...` để chọn thư mục ảnh, file `.zip`, ảnh iPhone **`.heic` / `.heif`**, `.jpg`, `.png`, hoặc dán link Google Drive / Google Sheets (tự động nạp ngay sau khi dán).
 - **Đọc Excel nhiều sheet tự động:** Đọc toàn bộ các sheet trong file `.xlsx`, `.xlsm`, `.xls`, `.csv`. Cho phép bấm trực tiếp vào ô trên bảng để chọn cột **MSSV**, **Họ tên** (hỗ trợ cả trường hợp tách cột `Họ lót` và `Tên`), và **Cột Điểm**; tự đồng bộ sang các sheet còn lại.
 - **Thích ứng mọi mẫu đề thi:** Hiện trước 1 ảnh mẫu để khoanh 3 vùng (`MSSV`, `Họ tên`, `Điểm`) và cho phép lưu thành mẫu form dùng lại cho những đợt chấm sau.
@@ -39,7 +40,10 @@ Tải phiên bản mới nhất tại trang [**Releases**](https://github.com/po
 ## 3. Hướng dẫn sử dụng nhanh (3 bước)
 
 ### Bước 1: Nạp ảnh bài thi & Chọn cột Excel
-1. **Chọn kho ảnh bài thi:** Kéo thả thư mục chứa ảnh (hoặc file `.zip`, ảnh `.heic`/`.jpg`), bấm **`Browse...`**, hoặc dán link Google Drive vào ô nhập.
+1. **Chọn kho ảnh bài thi** (chọn 1 trong 3 cách):
+   - **Cách nhanh nhất từ điện thoại:** Bấm **`📱 Quét QR ĐT`** → mở Camera trên iPhone/Android quét mã QR hiện trên màn hình → chọn nhiều ảnh từ Thư viện (hoặc chụp trực tiếp) → bấm **`Hoàn tất & Nạp vào app`**. *(Điện thoại và máy tính dùng chung Wi-Fi; nếu Wi-Fi trường chặn mạng nội bộ thì bật Hotspot điện thoại cho máy tính bắt 30 giây là bắn ảnh siêu nhanh.)*
+   - **Từ máy tính:** Kéo thả thư mục chứa ảnh (hoặc file `.zip`, ảnh `.heic`/`.jpg`), hoặc bấm **`Browse...`**.
+   - **Từ Google Drive:** Dán trực tiếp link thư mục Google Drive vào ô nhập (tự nạp).
 2. **Chọn file Excel danh sách lớp:** Kéo thả file `.xlsx`/`.xlsm`/`.xls`/`.csv`, bấm **`Browse...`**, hoặc dán link Google Sheets.
 3. **Kiểm tra cột trên bảng Excel:** Ứng dụng tự nhận diện cột `MSSV`, `Họ tên`, `Cột Điểm` và dòng bắt đầu trên **tất cả các sheet**. Nếu muốn đổi cột ghi điểm hoặc chọn lại cột khác, bấm chế độ chọn tương ứng rồi **bấm trực tiếp vào 1 ô bất kỳ trên bảng xem trước**.
 4. Bấm **`Bước tiếp theo →`**.
