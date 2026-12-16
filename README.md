@@ -1,6 +1,6 @@
-# Nhập Điểm Bài Thi (`NhapDiem`)
+# NhapDiem
 
-Ứng dụng desktop hỗ trợ giảng viên / trợ giảng **đọc tự động MSSV, Họ tên và Điểm chữ viết tay** từ ảnh chụp bài thi (hỗ trợ trực tiếp ảnh iPhone `.heic`) và ghi điểm vào file Excel nhiều sheet **hoàn toàn offline**, không cần cài đặt thêm môi trường hay tải thêm model.
+Ứng dụng desktop hỗ trợ giảng viên / trợ giảng **đọc tự động MSSV, Họ tên và Điểm chữ viết tay** từ ảnh chụp bài thi (hỗ trợ trực tiếp ảnh iPhone `.heic` và gửi ảnh nhanh từ điện thoại qua mã QR) rồi ghi điểm vào file Excel nhiều sheet **hoàn toàn offline**, không cần cài đặt thêm môi trường hay tải thêm model.
 
 > **Tác giả:** **Phu&Ly**  
 > **Support bởi:** **Antigravity**
@@ -13,20 +13,20 @@ Tải phiên bản mới nhất tại trang [**Releases**](https://github.com/po
 
 | Nền tảng | Tệp tải về | Trạng thái | Ghi chú |
 | :--- | :--- | :---: | :--- |
-| **Windows 10 / 11 (64-bit)** | `NhapDiemThongMinh-Windows-x64.exe` | **Stable** | 1 file `.exe` duy nhất (~183 MB). Chạy trực tiếp trên cả máy CPU lẫn GPU, không cần cài Python/Conda. |
-| **macOS Apple Silicon (M1–M4)** | `NhapDiemThongMinh-macOS-arm64-UNSTABLE.dmg` | **Unstable** | Bản port thử nghiệm cho macOS. Xem mục lưu ý Gatekeeper bên dưới trước khi mở lần đầu. |
+| **Windows 10 / 11 (64-bit)** | `NhapDiem-Windows-x64-beta.exe` | **Beta (Unstable nhẹ)** | 1 file `.exe` duy nhất (~185 MB). Chạy trực tiếp trên cả máy CPU lẫn GPU, không cần cài Python/Conda. Đã thử nghiệm thực tế trên Windows nhưng vẫn đang hoàn thiện thêm. |
+| **macOS Apple Silicon (M1–M4)** | `NhapDiem-macOS-arm64-unstable.dmg` | **Unstable** | Bản port thử nghiệm cho macOS (chưa test trực tiếp trên máy Mac). Xem mục lưu ý Gatekeeper bên dưới trước khi mở lần đầu. |
 
 ---
 
 ## 2. Tính năng nổi bật
 
-- **Nhận ảnh trực tiếp từ điện thoại qua mã QR (Wi-Fi nội bộ):** Bấm **`📱 Quét QR ĐT`** ngay ở Bước 1 → mở Camera iPhone/Android quét mã QR → chọn 1 phát 30–100 ảnh `.heic`/`.jpg` hoặc chụp trực tiếp từng bài để bắn thẳng vào ứng dụng mà không cần cáp, không cần cài app ngoài và không bị nén mờ chữ.
+- **Nhận ảnh trực tiếp từ điện thoại qua mã QR (Wi-Fi nội bộ):** Bấm **`📱 Quét QR ĐT`** ngay ở Bước 1 → mở Camera iPhone/Android quét mã QR → chọn 1 phát 30–100 ảnh `.heic`/`.jpg` gốc từ thư viện hoặc chụp trực tiếp từng bài để bắn thẳng vào ứng dụng mà không cần cáp, không cần cài app ngoài và không bị nén mờ chữ.
 - **Nạp dữ liệu linh hoạt:** Kéo thả hoặc bấm `Browse...` để chọn thư mục ảnh, file `.zip`, ảnh iPhone **`.heic` / `.heif`**, `.jpg`, `.png`, hoặc dán link Google Drive / Google Sheets (tự động nạp ngay sau khi dán).
 - **Đọc Excel nhiều sheet tự động:** Đọc toàn bộ các sheet trong file `.xlsx`, `.xlsm`, `.xls`, `.csv`. Cho phép bấm trực tiếp vào ô trên bảng để chọn cột **MSSV**, **Họ tên** (hỗ trợ cả trường hợp tách cột `Họ lót` và `Tên`), và **Cột Điểm**; tự đồng bộ sang các sheet còn lại.
 - **Thích ứng mọi mẫu đề thi:** Hiện trước 1 ảnh mẫu để khoanh 3 vùng (`MSSV`, `Họ tên`, `Điểm`) và cho phép lưu thành mẫu form dùng lại cho những đợt chấm sau.
 - **Tự căn chỉnh ảnh chụp lệch/nghiêng:** Khi chụp tay bị xoay góc hoặc xê dịch tờ giấy, ứng dụng tự căn chỉnh theo bố cục khung đề và vùng chữ in xung quanh trước khi cắt ô.
 - **Đọc chữ viết tay tiếng Việt Offline tích hợp sẵn:** Đóng gói sẵn bộ nhận diện chữ viết tay tiếng Việt (`VietOCR ONNX`) ngay trong file ứng dụng — chạy nhẹ trên CPU (~350–450 MB RAM), không cần mạng và không cần cài đặt thêm gì.
-- **Khớp thông minh theo MSSV trước:**
+- **Khớp ưu tiên theo MSSV trước:**
   - Ưu tiên đối chiếu **MSSV** trên toàn bộ các sheet.
   - Tự phát hiện sinh viên viết nhầm đảo vị trí giữa ô **MSSV ↔ Họ tên**.
   - Khi MSSV viết quá khó nhìn, tự liệt kê các sinh viên có khả năng dựa theo **Họ tên** để chọn nhanh 1 chạm.
@@ -87,19 +87,20 @@ Tải phiên bản mới nhất tại trang [**Releases**](https://github.com/po
 
 ## 5. Lưu ý khi mở lần đầu
 
-### Trên Windows (SmartScreen)
+### Trên Windows — Bản `Beta (Unstable nhẹ)`
 Vì file `.exe` được đóng gói độc lập và chưa mua chứng chỉ ký số thương mại, lần mở đầu tiên Windows Defender SmartScreen có thể hiện cảnh báo màu xanh:
 - Bấm **`More info` (Thông tin thêm)** → chọn **`Run anyway` (Vẫn chạy)**.
-- File không tạo rác trên Desktop; cấu hình và mẫu đề được lưu gọn trong thư mục người dùng hệ thống (`%LOCALAPPDATA%\NhapDiemThongMinh`).
+- Khi bấm **`📱 Quét QR ĐT`** lần đầu, nếu Windows Firewall hỏi cấp quyền mạng nội bộ thì chọn **`Allow` / Cho phép**.
+- File không tạo rác trên Desktop; cấu hình và mẫu đề được lưu gọn trong `%LOCALAPPDATA%\NhapDiem`.
 
 ### Trên macOS — Bản `Unstable` (Apple Silicon)
 Bản macOS hiện đang ở trạng thái **Unstable (thử nghiệm)** và chưa qua Apple Notarization:
-1. Mở file `NhapDiemThongMinh-macOS-arm64-UNSTABLE.dmg` và kéo **`NhapDiemThongMinh.app`** vào thư mục **`Applications`**.
+1. Mở file `NhapDiem-macOS-arm64-unstable.dmg` và kéo **`NhapDiem.app`** vào thư mục **`Applications`**.
 2. Nếu macOS báo *"app is damaged / cannot be opened because the developer cannot be verified"*, mở **Terminal** và chạy lệnh sau 1 lần duy nhất:
    ```bash
-   xattr -cr /Applications/NhapDiemThongMinh.app
+   xattr -cr /Applications/NhapDiem.app
    ```
-3. Mở lại ứng dụng từ `Applications`. Nếu gặp lỗi trên macOS, vui lòng phản hồi qua mục **Issues** trên kho lưu trữ này.
+3. Mở lại ứng dụng từ `Applications`. Nếu gặp lỗi trên Windows hoặc macOS, vui lòng phản hồi qua mục **Issues** trên kho lưu trữ này.
 
 ---
 
